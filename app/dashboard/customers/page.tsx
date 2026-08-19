@@ -1,0 +1,5 @@
+import CustomerManagement from "../../components/CustomerManagement";
+
+export default function Page() {
+  return <CustomerManagement />;
+}
